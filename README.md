@@ -1,6 +1,6 @@
 ## Oi, prazer, [***Lucas***](https://www.linkedin.com/in/lucasdoc/)!
 
-Sou Machine Learning Engineer na Datakie e pesquisador em Visão Computacional na PUCPR, onde curso Ciência da Computação (8º semestre) e o mestrado em Informática (PPGIA).
+Sou Machine Learning Engineer na Datakie, autônomo em https://lupont.com.br/ e pesquisador em Visão Computacional na PUCPR, onde curso o mestrado em Informática (PPGIA).
 
 Trabalho com sistemas de Deep Learning para cenários reais: documentos fiscais, cidades inteligentes e modelos que precisam funcionar com poucos dados ou imagens degradadas.
 
@@ -13,10 +13,9 @@ Trabalho com sistemas de Deep Learning para cenários reais: documentos fiscais,
 
 ## Projetos
 
+--**[Generate-Synthetic-Brazil-Documents](https://github.com/lucasdocunha/Generate-Synthetic-Brazil-Documents)**: gerador de dados sintéticos de documentos fiscais brasileiros, criado para construir bases de dados de treinamento e teste sem depender de informações reais.
 - **[sci-image-markdown](https://github.com/lucasdocunha/sci-image-markdown)**: fine-tuning de modelos multimodais para extrair tabelas de figuras científicas. Em avaliação própria no benchmark ICDAR 2026 Task 2, marcou 52,11 contra 35,97 do baseline oficial.
 - **[masters](https://github.com/lucasdocunha/masters)**: pesquisa do mestrado com cerca de 1,4 milhão de comprovantes fiscais da Câmara dos Deputados (CEAP), cobrindo representação multimodal, clusterização e rotulagem ativa.
-- **[MoE-PKLot](https://github.com/lucasdocunha/MoE-PKLot)**: Mixture of Experts com roteador esparso para classificação de vagas de estacionamento.
-- **[ML](https://github.com/lucasdocunha/ML)**: iniciação científica (PIBIC/CNPq) em adaptação de domínio para detecção de vagas.
 
 ## Interesses de pesquisa
 
