@@ -1,6 +1,6 @@
 ## Oi, prazer, [***Lucas***](https://www.linkedin.com/in/lucasdoc/)!
 
-Sou Machine Learning Engineer na Datakie, autônomo em https://lupont.com.br/ e pesquisador em Visão Computacional na PUCPR, onde curso o mestrado em Informática (PPGIA).
+Sou Machine Learning Engineer na Datakie, autônomo em [Lupont](https://lupont.com.br/) e pesquisador em Visão Computacional na PUCPR, onde curso o mestrado em Informática (PPGIA).
 
 Trabalho com sistemas de Deep Learning para cenários reais: documentos fiscais, cidades inteligentes e modelos que precisam funcionar com poucos dados ou imagens degradadas.
 
