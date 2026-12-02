@@ -6,7 +6,7 @@ Trabalho com sistemas de Deep Learning para cenários reais: documentos fiscais,
 
 ## Publicações
 
-- **[Benchmarking Spatial, Spectral, and Self-Supervised Cues for Face Forgery Detection under Realistic Degradation](https://arxiv.org/abs/2609.01511)** · SIBGRAPI 2026 · [código](https://github.com/lucasdocunha/FaceForgery-Benchmark)
+- **[Benchmarking Spatial, Spectral, and Self-Supervised Cues for Face Forgery Detection under Realistic Degradation](https://doi.org/10.1109/SIBGRAPI72550.2026.11799187)** · SIBGRAPI 2026 · [código](https://github.com/lucasdocunha/FaceForgery-Benchmark)
   Compara seis famílias de modelos em dados limpos e degradados. O DINOv3 congelado teve o melhor resultado sob degradação (ROC-AUC de 0,726).
 - **[An Ensemble-Based Self-Taught Learning Approach for Parking Space Classification Under Limited Data](https://arxiv.org/abs/2609.03258)** · IEEE SMC 2026 · [código](https://github.com/lucasdocunha/PKLot-Ensemble-STL)
   Usa um comitê de autoencoders para reduzir a necessidade de anotação, com acurácia entre 93% e 96% em avaliação cross-dataset (PKLot e CNRPark).
